@@ -1,0 +1,14 @@
+# Dataset
+News_Category_Dataset_v3.json
+
+# Model weights (hosted on HuggingFace Hub)
+best_distilbert/
+distilbert_news_classifier/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.env
